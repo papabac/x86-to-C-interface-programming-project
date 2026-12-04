@@ -67,4 +67,8 @@ The experiment demonstrates that assembly language is not necessarily faster tha
 
 Video Link: https://drive.google.com/file/d/1HXNgKTViFaXkdcomtTnTRCYuImsQ4jSz/view?usp=sharing
 
-Bacolod, Adrian
+Bacolod, Adrian 
+
+NOTE:
+
+Important files found in LBYARCH Project: main.c, kernel.c dotproduct.asm - two files calculate the dot product and the main runs the functions and the benchmarks and tests.
