@@ -15,10 +15,10 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Desktop\LBYARCH Project 2\main.c">
+    <ClCompile Include="main.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Desktop\LBYARCH Project 2\kernel.c">
+    <ClCompile Include="kernel.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

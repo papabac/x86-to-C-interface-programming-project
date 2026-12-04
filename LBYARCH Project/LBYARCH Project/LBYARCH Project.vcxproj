@@ -139,8 +139,8 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Desktop\LBYARCH Project 2\kernel.c" />
-    <ClCompile Include="..\..\..\..\Desktop\LBYARCH Project 2\main.c">
+    <ClCompile Include="kernel.c" />
+    <ClCompile Include="main.c">
       <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">/Qvec- %(AdditionalOptions)</AdditionalOptions>
       <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">/Qvec- %(AdditionalOptions)</AdditionalOptions>
       <AssemblerOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">AssemblyAndSourceCode</AssemblerOutput>
