@@ -43,7 +43,7 @@ The small performance differences in Release mode may also be influenced by CPU 
 
 As the vector size increased, the execution time of both kernels also increased. This is consistent with the linear time complexity, O(n), of the dot product algorithm, since every corresponding element of vectors A and B must be multiplied and accumulated.
 
-The largest vector size, 2³⁰, required approximately 8 GiB of memory for both vectors. The machine successfully processed this vector size without reducing it to 2²⁸ or 2²⁹.
+The machine successfully processed the largest vector size, 2³⁰, without reducing it to 2²⁸ or 2²⁹.
 
 ### Correctness and Floating-Point Accuracy
 
@@ -57,7 +57,7 @@ Both kernels passed the initial sanity check with an expected result of 70.0. Fu
 
 Although both kernels produced identical results, small differences were observed when compared with the double-precision reference. These differences are caused by accumulated rounding errors associated with single-precision floating-point arithmetic.
 
-The largest relative error was approximately 0.178% for the vector size of 2³⁰. Nevertheless, all assembly correctness checks against the C kernel passed.
+Nevertheless, all assembly correctness checks against the C kernel passed.
 
 ### Conclusion
 
@@ -66,3 +66,5 @@ Based on the experimental results, handwritten x86-64 assembly provides a signif
 The experiment demonstrates that assembly language is not necessarily faster than optimized high-level languages, particularly for straightforward computational tasks such as the dot product. Both implementations successfully completed all required vector sizes and passed all correctness comparisons.
 
 Video Link: https://drive.google.com/file/d/1HXNgKTViFaXkdcomtTnTRCYuImsQ4jSz/view?usp=sharing
+
+Bacolod, Adrian
