@@ -1,0 +1,4 @@
+﻿  Assembling x86-64 file using NASM
+cl : command line  warning D9002: ignoring unknown option '/Qvec-'
+  main.c
+  LBYARCH Project.vcxproj -> C:\Users\Adrian\source\repos\LBYARCH Project\x64\Debug\LBYARCH Project.exe

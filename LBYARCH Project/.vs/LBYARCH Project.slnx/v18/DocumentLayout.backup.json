@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adrian\\source\\repos\\LBYARCH Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCB2386E-A685-4F30-8D66-3D5B9F451AC7}|LBYARCH Project\\LBYARCH Project.vcxproj|C:\\Users\\Adrian\\Desktop\\LBYARCH Project 2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCB2386E-A685-4F30-8D66-3D5B9F451AC7}|LBYARCH Project\\LBYARCH Project.vcxproj|C:\\Users\\Adrian\\source\\repos\\LBYARCH Project\\LBYARCH Project\\dotproduct.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BCB2386E-A685-4F30-8D66-3D5B9F451AC7}|LBYARCH Project\\LBYARCH Project.vcxproj|solutionrelative:LBYARCH Project\\dotproduct.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dotproduct.asm",
+              "DocumentMoniker": "C:\\Users\\Adrian\\source\\repos\\LBYARCH Project\\LBYARCH Project\\dotproduct.asm",
+              "RelativeDocumentMoniker": "LBYARCH Project\\dotproduct.asm",
+              "ToolTip": "C:\\Users\\Adrian\\source\\repos\\LBYARCH Project\\LBYARCH Project\\dotproduct.asm",
+              "RelativeToolTip": "LBYARCH Project\\dotproduct.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-01T18:30:48.508Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Desktop\\LBYARCH Project 2\\main.c",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\LBYARCH Project 2\\main.c",
+              "ToolTip": "C:\\Users\\Adrian\\Desktop\\LBYARCH Project 2\\main.c",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\LBYARCH Project 2\\main.c",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-01T18:29:49.074Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

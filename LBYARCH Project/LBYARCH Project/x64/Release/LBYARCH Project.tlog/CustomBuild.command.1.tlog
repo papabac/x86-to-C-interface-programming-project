@@ -1,0 +1,2 @@
+^C:\USERS\ADRIAN\SOURCE\REPOS\LBYARCH PROJECT\LBYARCH PROJECT\DOTPRODUCT.ASM
+"C:\Program Files (x86)\SASM\NASM\nasm.exe" -f win64 "C:\Users\Adrian\source\repos\LBYARCH Project\LBYARCH Project\dotproduct.asm" -o "x64\Release\dotproduct.obj"
