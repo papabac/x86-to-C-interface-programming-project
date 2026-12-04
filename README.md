@@ -61,4 +61,8 @@ The largest relative error was approximately 0.178% for the vector size of 2¬≥‚Å
 
 ### Conclusion
 
-Based on the experimental results, handwritten x86-64 assembly provides a significant performance advantage over unoptimized C code in Debug mode. However, in Release mode, compiler optimization allows the C implementation to achieve nearly the
+Based on the experimental results, handwritten x86-64 assembly provides a significant performance advantage over unoptimized C code in Debug mode. However, in Release mode, compiler optimization allows the C implementation to achieve nearly the same performance as assembly.
+
+The experiment demonstrates that assembly language is not necessarily faster than optimized high-level languages, particularly for straightforward computational tasks such as the dot product. Both implementations successfully completed all required vector sizes and passed all correctness comparisons.
+
+Video Link: https://drive.google.com/file/d/1HXNgKTViFaXkdcomtTnTRCYuImsQ4jSz/view?usp=sharing
